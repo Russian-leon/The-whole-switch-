@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //the next reorder ways go to home and get more
+      let Category = "food";
+      let stock = 6;
+      let expiryDays = 5;
+
+      switch (Category) {
+        case "Elotronic":
+          if (stock == 0) {
+            console.log("out of stock");
+          } else if (stock < 5) {
+            alert(
+              "your stocks are left so please check your product and reorder again",
+            );
+          } else {
+            console.log("you have:-"+stock);
+          }
+          break;
+        //here i must add here stocks details ,now i can do code
+        case "food":
+          if (stock == 0) {
+            console.log("Out of Stock!.");
+          } else if (stock <= 5) {
+            alert("remainung your stocks are low");
+          } else {
+            if (expiryDays <= 0) {
+              console.log("Expired!");
+            } else if (expiryDays <= 3) {
+              console.log("Expiring soon!");
+            } else {
+              console.log("you have:-"+stock+"->Fresh and in stock :"+'your expirdate is available->'+expiryDays+':days');
+            }
+          }
+
+          break;
+        case "Furniture":
+          if (stock == 0) {
+            console.log("Out of stock");
+          } else if (stock < 5) {
+            console.log("low stocks");
+          } else {
+            console.log("in stock");
+          }
+
+        default:
+          console.log("invalid Category");
+      } //it is almost dome then i want to research more
+      //now i'm staring to think in real life senario
+
+      //the quation 2 ;
+      //    student Management System
+      //the done this stock
+    </script>
+  </body>
+</html>

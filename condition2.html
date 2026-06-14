@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>only if based program</title>
+</head>
+<body>
+
+    <script>
+    //thse are user entered/this naming canverntion useage of this store the authendication 
+    const CORRECT_USERNAME = 'Asfak';
+    const CORRECT_PASSWORD = 1234; 
+
+    // Get input from the user
+    const enteredUsername = prompt('Please enter your username:').trim();
+    const enteredPassword = Number(prompt('Please enter your password:'));
+
+ if(enteredUsername === CORRECT_USERNAME && enteredPassword === CORRECT_PASSWORD ){
+    alert('you are welcome'+enteredUsername+'!.loigned in💚')
+
+ }else{
+  alert('Sorry you can not go inside')
+ }
+         
+        
+        
+
+    </script>
+    
+</body>
+</html>

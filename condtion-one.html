@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the logic</title>
+</head>
+<body>
+    
+    <script>
+        // Stored credentials
+const correctUsername = "admin";//this is true corrent values
+const correctPassword = 1234; //and password
+
+// Get user input
+const userName = prompt("Enter your username:");//noramlly it takes string ,if i want to covert into number 
+const passWord = Number(prompt("Enter your password:"));//i can write like this 
+
+// Check conditions
+if (userName === correctUsername && passWord === correctPassword) {
+    alert("✅ Welcome! You are now logged in.");
+
+} else if (userName === correctUsername && passWord !== correctPassword) {
+    alert("❌ Wrong password! Please check your password and try again.");
+
+} else if (userName !== correctUsername && passWord === correctPassword) {
+    alert("❌ Wrong username! Please check your username and try again.");
+
+} else {
+    alert("❌ Wrong username and password! You cannot go inside.");
+}
+    
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The new bank loan system❤️</title>
+  </head>
+  <body>
+    <h1>Hello world</h1>
+
+    <script>
+      //loan eligibility
+      const MIN_AGE = 21;
+      const MAX_AGE = 60;
+      const MIN_SALARY = 50000;
+      const MIN_EXPERIENCE = 2;
+      const MIN_CIBIL = 700;
+
+      //   //collect user inputs and compare
+      const Name = prompt("Enter your name!");
+      const Age = Number(prompt("Enter your age"));
+      const salary = Number(prompt("Enter you Salary"));
+      const Experince = Number(prompt("Enter your experince"));
+      const Cibil = Number(prompt("enter your Cibil score"));
+
+      //if(!(Age >= MIN_AGE) && Age !== MAX_AGE && salary !== MIN_SALARY &&Experince !== MIN_EXPERIENCE&& Cibil !== MIN_CIBIL){
+
+        if (Age > MIN_AGE && Age < MAX_AGE) {
+
+          if (salary >= MIN_SALARY) {
+            if (Experince >= MIN_EXPERIENCE) {
+              if (Cibil >= MIN_CIBIL) {
+                alert(
+                  "Wel come back "+Name+"you can get loan from our bank!..😊", //when i'm coding time after checking whole condition the last time condition approve
+                );
+              } else {
+                alert("your Cibil is not matched");
+              }
+            } else {
+              alert("your experince is not matched");
+            }
+          } else {
+            alert("your salary is not enough ");
+          }
+        } else {
+          alert("Sorry:-" + Name + "your are not eligibile");
+        }
+      // else{
+      //   alert('your whole is not eligible so you can try again latter')
+      // }//this part some doubt
+    
+     
+    </script>
+  </body>
+</html>
